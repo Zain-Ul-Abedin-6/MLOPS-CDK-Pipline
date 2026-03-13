@@ -6,5 +6,6 @@ __pycache__
 *.egg-info
 
 # CDK asset staging directory
+.env
 .cdk.staging
 cdk.out
